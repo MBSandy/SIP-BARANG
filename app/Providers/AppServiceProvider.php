@@ -2,6 +2,9 @@
 
 namespace App\Providers;
 
+use App\Enums\TipeReferensiStok;
+use App\Models\BarangDatang;
+use Illuminate\Database\Eloquent\Relations\Relation;
 use Illuminate\Support\ServiceProvider;
 
 class AppServiceProvider extends ServiceProvider
@@ -19,6 +22,8 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        //
+        Relation::morphMap([
+            TipeReferensiStok::BarangDatang->value => BarangDatang::class,
+        ]);
     }
 }

@@ -65,4 +65,16 @@ document.addEventListener('DOMContentLoaded', () => {
             toast.style.display = 'none';
         }, 3200);
     });
+
+    // Prevent accidental double submissions
+    document.querySelectorAll('form[data-disable-on-submit]').forEach((form) => {
+        form.addEventListener('submit', () => {
+            const submitButton = form.querySelector('button[type="submit"]');
+            if (submitButton && !submitButton.disabled) {
+                submitButton.disabled = true;
+                submitButton.style.opacity = '0.7';
+                submitButton.textContent = submitButton.getAttribute('data-submitting-text') || 'Menyimpan...';
+            }
+        });
+    });
 });

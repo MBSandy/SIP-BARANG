@@ -680,6 +680,37 @@ tr:last-child td {
     font-size: 11px;
 }
 
+.filter-select {
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    padding: 8px 10px;
+    font-size: 11px;
+    background: #fff;
+    color: var(--ink);
+}
+
+.field input[readonly] {
+    background: #f8fafc;
+    color: #4a5a70;
+    cursor: not-allowed;
+}
+
+.mutasi-masuk {
+    color: var(--green);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.mutasi-keluar {
+    color: var(--red);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.tabular-num {
+    font-variant-numeric: tabular-nums;
+}
+
 @media (max-width: 1000px) {
     .sidebar {
         width: 220px;

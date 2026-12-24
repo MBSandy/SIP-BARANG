@@ -35,9 +35,17 @@
                 <span class="ico">♧</span>
                 <span class="label">Supplier</span>
             </a>
+            <a href="{{ route('barang-datang.index') }}" class="{{ request()->routeIs('barang-datang.*') ? 'active' : '' }}">
+                <span class="ico">⇩</span>
+                <span class="label">Barang Datang</span>
+            </a>
             <a href="{{ route('stok.index') }}" class="{{ request()->routeIs('stok.*') ? 'active' : '' }}">
                 <span class="ico">▥</span>
                 <span class="label">Stok Gudang</span>
+            </a>
+            <a href="{{ route('kartu-stok.index') }}" class="{{ request()->routeIs('kartu-stok.*') ? 'active' : '' }}">
+                <span class="ico">▣</span>
+                <span class="label">Kartu Stok</span>
             </a>
             <a href="{{ route('pengguna.index') }}" class="{{ request()->routeIs('pengguna.*') ? 'active' : '' }}">
                 <span class="ico">♙</span>
