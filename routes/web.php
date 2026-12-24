@@ -3,7 +3,9 @@
 use App\Enums\UserRole;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\BarangController;
+use App\Http\Controllers\BarangDatangController;
 use App\Http\Controllers\DashboardController;
+use App\Http\Controllers\KartuStokController;
 use App\Http\Controllers\PenggunaController;
 use App\Http\Controllers\ReferensiController;
 use App\Http\Controllers\SupplierController;
@@ -39,6 +41,10 @@ Route::middleware('auth')->group(function (): void {
         Route::post('/supplier', [SupplierController::class, 'store'])->name('supplier.store');
         Route::put('/supplier/{supplier}', [SupplierController::class, 'update'])->name('supplier.update');
         Route::delete('/supplier/{supplier}', [SupplierController::class, 'destroy'])->name('supplier.destroy');
+
+        Route::get('/barang-datang', [BarangDatangController::class, 'index'])->name('barang-datang.index');
+        Route::post('/barang-datang', [BarangDatangController::class, 'store'])->name('barang-datang.store');
+        Route::get('/kartu-stok', [KartuStokController::class, 'index'])->name('kartu-stok.index');
 
         Route::get('/pengguna', [PenggunaController::class, 'index'])->name('pengguna.index');
         Route::post('/pengguna', [PenggunaController::class, 'store'])->name('pengguna.store');
